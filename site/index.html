@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Roster: a CRM already set up for how you sell</title>
+  <meta name="description" content="Roster is a small CRM set up for coaches, marketing agencies and consultants: landing pages where people book a call, a pipeline, follow-up emails and texts that go by themselves, and reports on where your leads come from. Free, open source, and you host it.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="theme-color" content="#EFF3FF">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body>
+  <header class="top">
+    <img src="logo.svg" alt="Roster" width="160" height="51">
+    <nav><a href="app/">Try the demo</a><a href="https://github.com/amancollective/roster#install-it">Install</a><a href="https://github.com/amancollective/roster">GitHub</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>A CRM that's already set up for how you sell. <em>Pages, bookings and follow-ups included.</em></h1>
+      <p>Most CRMs hand you an empty database and a week of setup. Roster asks what kind of business you run, then gives you a booking page, a pipeline and follow-up emails and texts that make sense for it. Change any of it, or use it as it comes.</p>
+      <p class="cta"><a class="btn primary" href="app/">Try the demo</a><a class="btn" href="https://github.com/amancollective/roster#install-it">Install it</a></p>
+      <img class="shot" src="example.png" alt="Roster's pipeline for a coaching business: columns for Enquiry, Discovery call, Programme offer, Enrolled and Not now, with leads in each, and figures above: 11 people in the pipeline, 2 calls booked, and 3.2% of visitors sending the form.">
+    </section>
+    <section class="card">
+      <h2>What it does</h2>
+      <ul class="feats">
+        <li><b>Finds you leads</b>Landing pages you share in your bio, ads and posts. People leave their details and pick a time for a call. Each link records where the lead came from.</li>
+        <li><b>Books the call</b>Only times you're free, with gaps between calls. Add your calendar's secret address and busy times are blocked too.</li>
+        <li><b>Follows up for you</b>A welcome email, a reminder text the day before the call, and a nudge after a proposal. Ready-made for coaching, agencies and consulting.</li>
+        <li><b>Shows what works</b>Leads, calls and wins by source and by month, so you know which posts and ads bring clients.</li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2>How it works</h2>
+      <ol class="flow">
+        <li><b>Run Roster</b> on your own server, with Docker or on Render.</li>
+        <li><b>Pick your kind of business.</b> Roster sets up the stages, the booking page and the follow-ups.</li>
+        <li><b>Connect your mail</b> (any SMTP account) and, if you want texts, Twilio. Then share your page's link.</li>
+      </ol>
+<pre>docker run -d -p 8080:8080 -v roster-data:/data \
+  -e ROSTER_PASSWORD='choose-a-long-password' \
+  -e ROSTER_PUBLIC_URL='https://clients.yourbusiness.com' \
+  roster</pre>
+    </section>
+    <section class="card">
+      <h2>Polite by design</h2>
+      <p>Roster emails only people who asked to hear from you, and every email has a one-click link to stop them. Texts go only to people who ticked the box on your page, and a STOP reply ends them. It doesn't scrape or buy lists.</p>
+    </section>
+    <section class="card">
+      <h2>Want help?</h2>
+      <p>Roster is made by Aman Dudeja. To get it set up for your business, with pages and follow-ups that fit how you sell, get in touch at <a href="https://amandudeja.com">amandudeja.com</a>.</p>
+    </section>
+  </main>
+  <footer class="foot">Roster is open source under the GNU AGPL, version 3. The demo's business, people and numbers are made up. Twilio is a trademark of its owner; Roster isn't made by Twilio or connected with it.</footer>
+</body>
+</html>

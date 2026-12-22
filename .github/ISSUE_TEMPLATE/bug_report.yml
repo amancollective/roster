@@ -1,0 +1,36 @@
+name: Something's broken
+description: Roster isn't doing what it should.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what did you see instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where?
+      options:
+        - The pipeline and contacts
+        - Landing pages and booking
+        - Follow-up emails
+        - Follow-up texts
+        - CSV import
+        - Reports
+        - The dashboard
+        - Running the server
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: What happened
+      description: Say which kind of business you set up, and what you expected a follow-up or page to do. Change names and email addresses. Never paste a mail password or a Twilio token. Remove anything private first.
+  - type: input
+    id: setup
+    attributes:
+      label: Browser, device or system
+      placeholder: e.g. Docker on a VPS, Gmail SMTP and Twilio

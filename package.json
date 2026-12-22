@@ -1,0 +1,35 @@
+{
+  "name": "roster",
+  "version": "1.0.0",
+  "description": "A small CRM set up for one kind of business: coaching, a marketing agency or consulting. Roster gives you landing pages where people book a call, a pipeline, follow-up emails and texts that go by themselves, and reports on where your leads come from. It emails only people who asked to hear from you. You host it.",
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "private": true,
+  "author": "Aman Dudeja (https://amandudeja.com)",
+  "homepage": "https://github.com/amancollective/roster",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/amancollective/roster.git"
+  },
+  "bugs": {
+    "url": "https://github.com/amancollective/roster/issues"
+  },
+  "keywords": [
+    "crm",
+    "lead-generation",
+    "booking",
+    "email-follow-up",
+    "sms",
+    "small-business",
+    "self-hosted"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node --watch server.mjs",
+    "start": "node server.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test \"test/*.test.js\""
+  }
+}

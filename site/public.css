@@ -1,0 +1,30 @@
+@font-face { font-family: 'Host Grotesk'; src: url('/fonts/host-grotesk.woff2') format('woff2'); font-weight: 300 800; font-display: swap; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #F5F7FC; color: #2B3352; font: 16px/1.55 'Host Grotesk', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+.pub { max-width: 620px; margin: 0 auto; padding: 40px 20px 30px; }
+.pub-head { margin-bottom: 22px; }
+.biz { margin: 0 0 6px; font-size: 13px; font-weight: 600; letter-spacing: .07em; text-transform: uppercase; color: var(--brand); }
+h1 { margin: 0; color: #0F1A45; font-size: clamp(28px, 6vw, 38px); line-height: 1.12; letter-spacing: -.025em; font-weight: 650; }
+.sub { margin: 12px 0 0; font-size: 18px; }
+.pub-form { background: #fff; border: 1px solid #DDE3F2; border-radius: 16px; padding: 22px; display: grid; gap: 16px; }
+.f { display: grid; gap: 5px; font-weight: 600; color: #0F1A45; font-size: 15px; }
+.hint { font-weight: 400; color: #6A739A; font-size: 13px; margin-left: 6px; }
+input, textarea { font: inherit; color: #0F1A45; border: 1px solid #C9D1EA; border-radius: 9px; padding: 10px 12px; width: 100%; background: #fff; }
+input:focus, textarea:focus, button:focus-visible, .opt input:focus-visible + span { outline: 2px solid var(--brand); outline-offset: 2px; }
+.check { display: flex; gap: 10px; align-items: flex-start; font-size: 14.5px; }
+.check input { width: 18px; height: 18px; margin-top: 3px; flex: none; accent-color: var(--brand); }
+button { font: inherit; font-weight: 650; font-size: 17px; color: #fff; background: var(--brand); border: 0; border-radius: 10px; padding: 13px 18px; cursor: pointer; }
+button:hover { filter: brightness(1.08); }
+.times { border: 0; padding: 0; margin: 0; display: grid; gap: 12px; }
+.times legend { font-weight: 600; color: #0F1A45; margin-bottom: 8px; padding: 0; }
+.day-name { margin: 0 0 6px; font-size: 14px; font-weight: 600; color: #46507A; }
+.opts { display: flex; flex-wrap: wrap; gap: 6px; }
+.opt input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.opt span { display: inline-block; border: 1px solid #C9D1EA; border-radius: 8px; padding: 6px 10px; font-size: 14px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.opt input:checked + span { background: var(--brand); border-color: var(--brand); color: #fff; }
+.err { margin: 0; background: #FDE3E7; color: #A3122B; border-radius: 9px; padding: 10px 12px; }
+.note { margin: 0; color: #46507A; }
+.fine { margin: 0; font-size: 13px; color: #6A739A; }
+.hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.pub-foot { text-align: center; font-size: 13px; color: #8189AC; padding: 0 20px 30px; }
+a { color: var(--brand); }
